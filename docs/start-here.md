@@ -9,9 +9,9 @@ python3 -m venv .venv
 ```
 
 ## 2. Firmware
-Most commands need the custom firmware: buttons, pads, knobs, notes, loading and saving songs. It's in the download as `firmware/deluge-v1.3.0-r15.bin`. Without it, you can still read the screen, copy files to and from the card, and use `follow.py` and `listen.py` on official community firmware 1.3.0, which is also in the download.
+Most commands need the custom firmware: buttons, pads, knobs, notes, loading and saving songs. It's in the download as `firmware/deluge-v1.3.0-r16.bin`. Without it, you can still read the screen, copy files to and from the card, and use `follow.py` and `listen.py` on official community firmware 1.3.0, which is also in the download.
 
-Same as the r15 build that has been running on a Deluge, with one folder name in a debug text blanked. This exact file hasn't been installed on a Deluge yet. Keep the official 1.3.0 file on your computer so you can go back.
+Same as the r16 build that a Deluge runs today, with one folder name in a debug text blanked. This exact file hasn't been installed on a Deluge yet. Keep the official 1.3.0 file on your computer so you can go back.
 
 To install either one:
 1. Back up the whole SD card to your computer.

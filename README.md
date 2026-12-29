@@ -31,11 +31,11 @@ The music stays on the Deluge. Nothing here streams notes to it. It works the De
 
 ## The custom firmware
 
-It's in the [download](https://github.com/abusch419/claude-deluge-control/releases/tag/v1.0) as `firmware/deluge-v1.3.0-r15.bin`. The source is the public [`claude/newclip` branch](https://github.com/abusch419/DelugeFirmware/tree/claude/newclip) of the community firmware, at commit `8db70422`.
+It's in the [download](https://github.com/abusch419/claude-deluge-control/releases/latest) as `firmware/deluge-v1.3.0-r16.bin`. It is community firmware 1.3.0 plus the USB remote control, built from [this source](https://github.com/abusch419/DelugeFirmware/tree/b61a03564ad4e92de37619cc3b9b6bcb3ba24f13).
 
-Same as the r15 build that has been running on a Deluge, with one folder name in a debug text blanked. This exact file hasn't been installed on a Deluge yet. Keep the official 1.3.0 file on your computer so you can go back.
+Same as the r16 build that a Deluge runs today, with one folder name in a debug text blanked. This exact file hasn't been installed on a Deluge yet. Keep the official 1.3.0 file on your computer so you can go back.
 
-Known problem in r15: sampling into a kit row can lock the Deluge up. The newest source fixes it.
+r16 replaces r15. It has a fix for r15 locking up when a script starts sampling into a kit row.
 
 - **Needs it:** everything in `deluge.py` and `live.py` except `deluge.py screen`: buttons, pads, knobs, reading the song, notes, loading and saving.
 - **Works on official community firmware 1.3.0:** `deluge.py screen`, the three file tools in `tools/` that use the card, `follow.py` and `listen.py`. `safe_check.py` and `snare_throw.py` don't talk to the Deluge.
