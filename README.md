@@ -31,7 +31,11 @@ The music stays on the Deluge. Nothing here streams notes to it. It works the De
 
 ## The custom firmware
 
-It isn't in the download yet. You have to build it yourself from the public [`claude/newclip` branch](https://github.com/abusch419/DelugeFirmware/tree/claude/newclip) of the community firmware.
+It's in the [download](https://github.com/abusch419/claude-deluge-control/releases/tag/v1.0) as `firmware/deluge-v1.3.0-r15.bin`. The source is the public [`claude/newclip` branch](https://github.com/abusch419/DelugeFirmware/tree/claude/newclip) of the community firmware, at commit `8db70422`.
+
+Same as the r15 build that has been running on a Deluge, with one folder name in a debug text blanked. This exact file hasn't been installed on a Deluge yet. Keep the official 1.3.0 file on your computer so you can go back.
+
+Known problem in r15: sampling into a kit row can lock the Deluge up. The newest source fixes it.
 
 - **Needs it:** everything in `deluge.py` and `live.py` except `deluge.py screen`: buttons, pads, knobs, reading the song, notes, loading and saving.
 - **Works on official community firmware 1.3.0:** `deluge.py screen`, the three file tools in `tools/` that use the card, `follow.py` and `listen.py`. `safe_check.py` and `snare_throw.py` don't talk to the Deluge.
@@ -45,6 +49,6 @@ It isn't in the download yet. You have to build it yourself from the public [`cl
 ## Good to know
 
 - This is not [deluge-claude-control](https://github.com/abusch419/deluge-claude-control), which lights up the Deluge's pads to show what Claude Code is doing. This one works the Deluge itself.
-- There is no license for these tools yet. The firmware file in the download keeps its own license, included beside it.
+- There is no license for these tools yet. The firmware files in the download keep their own license, included beside it.
 
 This is a hobby project with no warranty. Firmware and card writes are at your own risk.
